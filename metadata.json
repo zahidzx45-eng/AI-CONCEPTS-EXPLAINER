@@ -1,0 +1,6 @@
+{
+  "name": "LucidNote — AI Concept Explainer",
+  "description": "Interactive AI concept explainer with adjustable depth levels, structured visual breakdowns, understanding quizzes, and contextual follow-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
